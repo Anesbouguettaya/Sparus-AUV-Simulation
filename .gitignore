@@ -1,0 +1,23 @@
+# MATLAB generated files
+*.asv
+*.m~
+*.autosave
+
+# Simulink generated files
+slprj/
+*.slxc
+
+# MAT files (data)
+*.mat
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+.vscode/
+
+# Temporary files
+*.tmp
+*.temp
